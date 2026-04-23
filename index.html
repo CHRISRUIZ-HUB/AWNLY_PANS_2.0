@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Only Pans | Premium Cookware</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="wrap utility-inner">
+      <div class="utility-left">
+        <a href="#">OFFERS</a>
+        <a href="#">QUALITY GUARANTEE</a>
+        <a href="#">CUSTOMER CARE</a>
+      </div>
+      <div class="utility-right">
+        <span id="todayDate"></span>
+        <span id="todayTime"></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark">OP</span>
+        <span class="brand-text">
+          <strong>Only Pans</strong>
+          <small>Finest Pans &amp; Cooking Wares</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#shop">Shop</a>
+        <a href="#categories">Collections</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cart-button" id="cartBtn">Cart <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-slides">
+        <div class="hero-slide active" style="background-image: linear-gradient(rgba(5,16,32,.58), rgba(5,16,32,.58)), url('https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="hero-slide" style="background-image: linear-gradient(rgba(5,16,32,.58), rgba(5,16,32,.58)), url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="hero-slide" style="background-image: linear-gradient(rgba(5,16,32,.58), rgba(5,16,32,.58)), url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1600&q=80');"></div>
+      </div>
+
+      <div class="wrap hero-content">
+        <span class="eyebrow">IN THE SPOTLIGHT</span>
+        <h1>Cook with confidence using premium pans built for real kitchens.</h1>
+        <p>
+          Only Pans offers durable frying pans, cookware sets, and kitchen essentials
+          designed for everyday use, long-term value, and better cooking results.
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="primary-btn">Shop Now</a>
+          <a href="#featured" class="secondary-btn">Explore Featured Picks</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-strip" id="featured">
+      <div class="wrap">
+        <div class="section-intro left">
+          <span class="section-tag">Kitchen Highlights</span>
+          <h2>Featured Products</h2>
+          <p>Discover popular cookware picks trusted for daily cooking, meal prep, and modern kitchen use.</p>
+        </div>
+
+        <div class="mini-news-grid">
+          <article class="mini-news-card">
+            <span class="mini-label">Best Seller</span>
+            <h3>Classic Non-Stick Fry Pan</h3>
+            <p>Lightweight, durable, and made for everyday frying and sautéing.</p>
+          </article>
+          <article class="mini-news-card">
+            <span class="mini-label">New Arrival</span>
+            <h3>Tri-Ply Stainless Sauce Pan</h3>
+            <p>Even heat distribution for sauces, soups, and stovetop precision.</p>
+          </article>
+          <article class="mini-news-card">
+            <span class="mini-label">Kitchen Favorite</span>
+            <h3>Cast Iron Skillet</h3>
+            <p>Reliable searing power and long-lasting performance for serious cooks.</p>
+          </article>
+          <article class="mini-news-card">
+            <span class="mini-label">Bundle Pick</span>
+            <h3>Everyday Cookware Set</h3>
+            <p>A practical starter set for home kitchens and new apartment setups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="programs-section" id="categories">
+      <div class="wrap">
+        <div class="section-intro center narrow">
+          <span class="section-tag">Collections</span>
+          <h2>Cookware for every style of cooking</h2>
+          <p>Choose from premium pans, versatile cookware, and practical kitchen accessories.</p>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card">
+            <img src="https://images.unsplash.com/photo-1584990347449-a9f6f5d4d1f3?auto=format&fit=crop&w=900&q=80" alt="Frying pans" />
+            <div class="program-body">
+              <h3>Pans</h3>
+              <p>Non-stick, cast iron, and stainless options for frying, sautéing, and searing.</p>
+            </div>
+          </article>
+          <article class="program-card">
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=900&q=80" alt="Cookware set" />
+            <div class="program-body">
+              <h3>Cookware</h3>
+              <p>Pots, sauce pans, and complete sets designed for practical everyday cooking.</p>
+            </div>
+          </article>
+          <article class="program-card">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Kitchen accessories" />
+            <div class="program-body">
+              <h3>Accessories</h3>
+              <p>Utensils, lids, and useful add-ons that complete your cooking setup.</p>
+            </div>
+          </article>
+          <article class="program-card">
+            <img src="https://images.unsplash.com/photo-1625944525533-473f1b3d54f6?auto=format&fit=crop&w=900&q=80" alt="Premium kitchen products" />
+            <div class="program-body">
+              <h3>Premium Picks</h3>
+              <p>Stylish, long-lasting pieces for people who want both function and presentation.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="wrap">
+        <div class="section-intro center narrow">
+          <span class="section-tag">Shop</span>
+          <h2>Browse our cookware collection</h2>
+          <p>Search products, filter by category, and add your favorite items to cart.</p>
+        </div>
+
+        <div class="shop-controls">
+          <input type="text" id="searchInput" placeholder="Search products..." />
+          <div class="filter-row">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Pans">Pans</button>
+            <button class="filter-btn" data-category="Cookware">Cookware</button>
+            <button class="filter-btn" data-category="Accessories">Accessories</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="metrics-section">
+      <div class="wrap">
+        <div class="section-intro left narrow-left">
+          <span class="section-tag">Why Only Pans</span>
+          <h2>Designed for durability, value, and daily use.</h2>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <strong>10+</strong>
+            <span>Cookware styles</span>
+          </div>
+          <div class="metric-card">
+            <strong>3</strong>
+            <span>Main collections</span>
+          </div>
+          <div class="metric-card">
+            <strong>Premium</strong>
+            <span>Material quality</span>
+          </div>
+          <div class="metric-card">
+            <strong>Fast</strong>
+            <span>Order process</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial-section" id="about">
+      <div class="wrap testimonial-grid">
+        <div>
+          <span class="section-tag">About Us</span>
+          <h2>Quality cookware for better everyday cooking.</h2>
+          <p>
+            Only Pans focuses on dependable kitchen tools that combine practical design,
+            solid materials, and an elevated look. Whether you are setting up a new home
+            kitchen or upgrading your go-to pan, our goal is to give you cookware that
+            feels worth using every day.
+          </p>
+        </div>
+        <blockquote class="testimonial-card">
+          “Good cookware makes cooking easier, more consistent, and more enjoyable. That is what we want every customer to feel when using Only Pans.”
+          <footer>— Only Pans Team</footer>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>Only Pans</h3>
+        <p>Premium pans and quality cooking wares for modern kitchens.</p>
+        <p>Batac City, Ilocos Norte, Philippines</p>
+        <p>hello@onlypans.com</p>
+        <p>+63 900 000 0000</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#categories">Collections</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>&copy; 2026 Only Pans. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button id="closeCartBtn" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-total">Total: ₱<span id="cartTotal">0.00</span></div>
+      <button class="primary-btn full" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
